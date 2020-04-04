@@ -63,7 +63,7 @@ After you finish your feature, you should commit your code first, then resolved 
 # make sure you are on the correct branch
 git branch
 
-# add files you have edited (not recommend this way, if possible, do it individually)
+# add files you have edited (not recommended, if possible, do it individually)
 git add .
 
 # commit your change
