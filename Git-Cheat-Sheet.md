@@ -1,3 +1,5 @@
+** Before you actually run the comment line below, please read the description first. As well, please check the placeholder when it needs. Do things after you think clearly. If you don't understand, check online see how the other people did first. **
+
 ## Getting Started
 
 ### 1. Clone this project
