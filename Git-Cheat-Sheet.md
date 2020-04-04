@@ -1,4 +1,4 @@
-###### ***Before you actually run the comment line below, please read the description first. As well, please change the placeholder when it needs. Do things after you think clearly. If you don't understand, check online see how the other people did first.***
+###### ***Do not just copy, paste and run the comment line below directly, please read the description first. As well, please change the placeholder when it needs. Do things after you think clearly. If you don't understand, check online see how the other people did first.***
 
 ## Getting Started
 
